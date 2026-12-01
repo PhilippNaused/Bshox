@@ -84,5 +84,10 @@ public static class SequenceEqualAssertions
         {
             return Task.FromResult(Check(metadata));
         }
+
+        protected override string GetExpectation()
+        {
+            return $"to be sequence equal to {expected}";
+        }
     }
 }
