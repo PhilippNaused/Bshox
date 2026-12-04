@@ -20,7 +20,7 @@ internal partial class ForecastSerializer;
 [JsonSerializable(typeof(Forecast[]))]
 internal sealed partial class ForecastJsonContext : JsonSerializerContext;
 
-[GeneratedMessagePackResolver]
+[MessagePackSerializable(typeof(Forecast[]))]
 internal partial class MyMessagePackResolver;
 
 /// <summary>

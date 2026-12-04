@@ -12,8 +12,8 @@ LaunchCount=2  WarmupCount=10
 ```
 | Method           |        Mean |     Error | Ratio | Allocated | Alloc Ratio |
 |------------------|------------:|----------:|------:|----------:|------------:|
-| Bshox            |    730.3 ns |  20.79 ns |  1.00 |   4.16 KB |        1.00 |
-| System.Text.Json | 26,273.3 ns | 173.07 ns | 36.04 |  15.45 KB |        3.72 |
-| MessagePack      |  2,583.2 ns |  26.73 ns |  3.54 |   4.16 KB |        1.00 |
-| protobuf-net     |  7,700.0 ns |  36.09 ns | 10.56 |   4.29 KB |        1.03 |
-| Google.Protobuf  |  3,942.6 ns |  94.55 ns |  5.41 |   15.5 KB |        3.73 |
+| Bshox            |    756.2 ns |  32.26 ns |  1.00 |   4.16 KB |        1.00 |
+| System.Text.Json | 26,220.7 ns | 139.77 ns | 34.81 |  15.45 KB |        3.72 |
+| MessagePack      |  1,200.2 ns |   8.97 ns |  1.59 |   4.16 KB |        1.00 |
+| protobuf-net     |  7,886.3 ns |  33.94 ns | 10.47 |   4.29 KB |        1.03 |
+| Google.Protobuf  |  4,085.8 ns |  27.88 ns |  5.42 |   15.5 KB |        3.73 |

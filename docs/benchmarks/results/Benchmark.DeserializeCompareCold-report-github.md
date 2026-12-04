@@ -12,8 +12,8 @@ RunStrategy=ColdStart  UnrollFactor=1  WarmupCount=1
 ```
 | Method           |      Mean |     Error | Ratio | Allocated | Alloc Ratio |
 |------------------|----------:|----------:|------:|----------:|------------:|
-| Bshox            |  2.471 ms | 0.0697 ms |  1.00 |   4.16 KB |        1.00 |
-| System.Text.Json | 14.903 ms | 0.3911 ms |  6.04 |  15.45 KB |        3.72 |
-| MessagePack      |  5.118 ms | 0.1044 ms |  2.07 |   4.16 KB |        1.00 |
-| protobuf-net     | 25.490 ms | 0.2889 ms | 10.33 |   4.29 KB |        1.03 |
-| Google.Protobuf  |  3.265 ms | 0.0933 ms |  1.32 |   15.5 KB |        3.73 |
+| Bshox            |  2.547 ms | 0.0767 ms |  1.00 |   4.16 KB |        1.00 |
+| System.Text.Json | 14.847 ms | 0.2101 ms |  5.84 |  15.45 KB |        3.72 |
+| MessagePack      |  4.868 ms | 0.1004 ms |  1.91 |   4.16 KB |        1.00 |
+| protobuf-net     | 25.229 ms | 0.3171 ms |  9.92 |   4.29 KB |        1.03 |
+| Google.Protobuf  |  3.385 ms | 0.1027 ms |  1.33 |   15.5 KB |        3.73 |
