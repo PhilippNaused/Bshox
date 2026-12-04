@@ -12,8 +12,7 @@ public static partial class DefaultContracts
     /// A Bshox contract for a <see cref="System.Collections.Generic.Dictionary{TKey,TValue}"/>.
     /// </summary>
     public static BshoxContract<Dictionary<TKey, TValue>> Dictionary<TKey, TValue>(BshoxContract<TKey> keyContract, BshoxContract<TValue> valueContract) where TKey : notnull
-        => new DictionaryContract<Dictionary<TKey, TValue>, TKey, TValue>(keyContract, valueContract,
-            factory: static count => new Dictionary<TKey, TValue>(count));
+        => new DictionaryContract3<TKey, TValue>(keyContract, valueContract);
 
     /// <summary>
     /// A Bshox contract for a <see cref="System.Collections.Generic.IDictionary{TKey,TValue}"/>.

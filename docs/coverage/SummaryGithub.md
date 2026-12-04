@@ -5,13 +5,13 @@
 |:-------------------|:-------------------------------------|
 | Parser:            | MultiReport (8x DynamicCodeCoverage) |
 | Assemblies:        | 3                                    |
-| Classes:           | 59                                   |
-| Files:             | 65                                   |
-| **Line coverage:** | 91.8% (4399 of 4788)                 |
-| Covered lines:     | 4399                                 |
-| Uncovered lines:   | 389                                  |
-| Coverable lines:   | 4788                                 |
-| Total lines:       | 8771                                 |
+| Classes:           | 60                                   |
+| Files:             | 66                                   |
+| **Line coverage:** | 91.9% (4442 of 4833)                 |
+| Covered lines:     | 4442                                 |
+| Uncovered lines:   | 391                                  |
+| Coverable lines:   | 4833                                 |
+| Total lines:       | 8838                                 |
 
 </details>
 
@@ -35,6 +35,7 @@
 | Bshox.Contracts.CollectionContractBase |     98.8% |
 | Bshox.Contracts.DictionaryContract     |      100% |
 | Bshox.Contracts.DictionaryContract2    |      100% |
+| Bshox.Contracts.DictionaryContract3    |     95.6% |
 | Bshox.Contracts.DictionaryContractBase |     96.2% |
 | Bshox.DefaultContracts                 |     93.8% |
 | Bshox.Internals.EncodingHelper         |     83.3% |

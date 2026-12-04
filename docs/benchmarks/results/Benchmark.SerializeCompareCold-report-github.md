@@ -12,14 +12,14 @@ RunStrategy=ColdStart  UnrollFactor=1  WarmupCount=1
 ```
 | Method           | Count |       Mean |     Error | Ratio | Allocated | Alloc Ratio |
 |------------------|-------|-----------:|----------:|------:|----------:|------------:|
-| Bshox            | 1     |   5.717 ms | 0.1366 ms |  1.00 |         - |          NA |
-| System.Text.Json | 1     |  33.738 ms | 0.4533 ms |  5.91 |     136 B |          NA |
-| MessagePack      | 1     |  16.212 ms | 0.2555 ms |  2.84 |         - |          NA |
-| protobuf-net     | 1     |  16.328 ms | 0.3498 ms |  2.86 |      80 B |          NA |
-| Google.Protobuf  | 1     |   7.246 ms | 0.1530 ms |  1.27 |      56 B |          NA |
+| Bshox            | 1     |   5.464 ms | 0.0846 ms |  1.00 |         - |          NA |
+| System.Text.Json | 1     |  33.537 ms | 0.3573 ms |  6.14 |     136 B |          NA |
+| MessagePack      | 1     |  16.315 ms | 0.3960 ms |  2.99 |         - |          NA |
+| protobuf-net     | 1     |  16.164 ms | 0.2183 ms |  2.96 |      80 B |          NA |
+| Google.Protobuf  | 1     |   7.135 ms | 0.1076 ms |  1.31 |      56 B |          NA |
 |                  |       |            |           |       |           |             |
-| Bshox            | 1000  |  11.865 ms | 0.1306 ms |  1.00 |         - |          NA |
-| System.Text.Json | 1000  | 128.728 ms | 0.7285 ms | 10.85 |     136 B |          NA |
-| MessagePack      | 1000  |  21.634 ms | 0.2647 ms |  1.82 |         - |          NA |
-| protobuf-net     | 1000  |  66.549 ms | 0.5102 ms |  5.61 |  357000 B |          NA |
-| Google.Protobuf  | 1000  |  42.590 ms | 0.2316 ms |  3.59 |   56000 B |          NA |
+| Bshox            | 1000  |  11.427 ms | 0.0918 ms |  1.00 |         - |          NA |
+| System.Text.Json | 1000  | 128.889 ms | 1.4100 ms | 11.28 |     136 B |          NA |
+| MessagePack      | 1000  |  21.434 ms | 0.2219 ms |  1.88 |         - |          NA |
+| protobuf-net     | 1000  |  66.537 ms | 0.3159 ms |  5.82 |  357000 B |          NA |
+| Google.Protobuf  | 1000  |  42.854 ms | 0.1982 ms |  3.75 |   56000 B |          NA |
