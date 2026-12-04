@@ -24,7 +24,7 @@ internal abstract class DictionaryContractBase<TDict, TKey, TValue>(BshoxContrac
 
         writer.WriteArrayHeader(count, BshoxEncoding.Object);
 
-#if NET6_0_OR_GREATER
+#if NET
         foreach ((TKey key, TValue value1) in value)
         {
 #else

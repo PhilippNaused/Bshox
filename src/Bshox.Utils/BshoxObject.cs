@@ -33,7 +33,7 @@ public sealed class BshoxObject() : BshoxValue(BshoxEncoding.Object), ICollectio
     public override void Write(ref BshoxWriter writer)
     {
         writer.IncreaseDepth();
-#if NET6_0_OR_GREATER
+#if NET
         foreach ((uint key, BshoxValue value) in _values)
         {
 #else
@@ -58,7 +58,7 @@ public sealed class BshoxObject() : BshoxValue(BshoxEncoding.Object), ICollectio
         }
         _ = text.Append(Constants.StartObject).AppendLine();
         indent++;
-#if NET6_0_OR_GREATER
+#if NET
         foreach ((uint key, BshoxValue value) in _values)
         {
 #else

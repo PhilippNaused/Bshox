@@ -51,7 +51,7 @@ public sealed class BshoxBlob(byte[] Data) : BshoxValue(BshoxEncoding.Prefixed)
 
     public string AsHexString()
     {
-#if NET6_0_OR_GREATER
+#if NET
         return Convert.ToHexString(Data);
 #else
         return BitConverter.ToString(Data).Replace("-", "");

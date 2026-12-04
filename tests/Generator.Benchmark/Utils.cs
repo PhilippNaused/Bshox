@@ -65,7 +65,7 @@ public static class Utils
 
     public static string ToHex(this byte[] bytes)
     {
-#if NET6_0_OR_GREATER
+#if NET
         return Convert.ToHexString(bytes);
 #else
         return BitConverter.ToString(bytes).Replace("-", "");
