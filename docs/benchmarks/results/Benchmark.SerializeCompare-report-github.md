@@ -12,14 +12,14 @@ LaunchCount=2  WarmupCount=10
 ```
 | Method           | Count |            Mean |         Error | Ratio | Allocated | Alloc Ratio |
 |------------------|-------|----------------:|--------------:|------:|----------:|------------:|
-| Bshox            | 1     |        501.3 ns |       2.49 ns |  1.00 |         - |          NA |
-| System.Text.Json | 1     |     19,136.9 ns |      69.17 ns | 38.18 |     136 B |          NA |
-| MessagePack      | 1     |      1,700.7 ns |       6.19 ns |  3.39 |         - |          NA |
-| protobuf-net     | 1     |     11,872.3 ns |     137.59 ns | 23.68 |      80 B |          NA |
-| Google.Protobuf  | 1     |      4,810.3 ns |     180.98 ns |  9.60 |      56 B |          NA |
+| Bshox            | 1     |        502.7 ns |       1.28 ns |  1.00 |         - |          NA |
+| System.Text.Json | 1     |     19,281.1 ns |     353.02 ns | 38.35 |     136 B |          NA |
+| MessagePack      | 1     |        414.5 ns |       1.55 ns |  0.82 |         - |          NA |
+| protobuf-net     | 1     |     11,883.3 ns |     148.72 ns | 23.64 |      80 B |          NA |
+| Google.Protobuf  | 1     |      4,768.2 ns |      53.61 ns |  9.48 |      56 B |          NA |
 |                  |       |                 |               |       |           |             |
-| Bshox            | 1000  |    562,552.9 ns |  12,652.02 ns |  1.00 |         - |          NA |
-| System.Text.Json | 1000  | 21,498,300.2 ns |  69,826.06 ns | 38.26 |     136 B |          NA |
-| MessagePack      | 1000  |  1,869,033.3 ns |  10,894.99 ns |  3.33 |         - |          NA |
-| protobuf-net     | 1000  | 12,767,413.3 ns | 275,008.94 ns | 22.72 |  357000 B |          NA |
-| Google.Protobuf  | 1000  |  6,479,113.8 ns |  87,814.16 ns | 11.53 |   56000 B |          NA |
+| Bshox            | 1000  |    562,475.4 ns |   8,691.25 ns |  1.00 |         - |          NA |
+| System.Text.Json | 1000  | 21,226,199.4 ns |  93,284.68 ns | 37.76 |     136 B |          NA |
+| MessagePack      | 1000  |    498,287.7 ns |   4,346.19 ns |  0.89 |         - |          NA |
+| protobuf-net     | 1000  | 12,337,149.5 ns | 113,279.50 ns | 21.95 |  357000 B |          NA |
+| Google.Protobuf  | 1000  |  6,176,719.3 ns |  65,734.12 ns | 10.99 |   56000 B |          NA |

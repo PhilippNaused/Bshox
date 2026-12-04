@@ -33,9 +33,6 @@ public class DeserializeCompare
     [GlobalSetup]
     public void Setup()
     {
-        // doesn't work: MessagePack.FormatterNotRegisteredException : System.DateTime[] is not registered in resolver: Benchmark.Models.MyMessagePackResolver
-        // MessagePackSerializer.DefaultOptions = MessagePackSerializer.DefaultOptions.WithResolver(MyMessagePackResolver.Instance);
-
         MemoryStream stream;
         data = Forecast.GetRandom();
         data2 = Forecast.GetRandom2();
@@ -53,7 +50,7 @@ public class DeserializeCompare
         _bshoxData = Get(stream.ToArray());
 
         stream = new();
-        MessagePackSerializer.Serialize(stream, data);
+        MessagePackSerializer.Serialize(stream, data, MessagePackSerializerOptions.DefaultAot);
         _messageData = Get(stream.ToArray());
 
         _googleData = Get(data2.ToByteArray());
@@ -84,7 +81,7 @@ public class DeserializeCompare
     [Benchmark]
     public Forecast MessagePack()
     {
-        return MessagePackSerializer.Deserialize<Forecast>(in _messageData);
+        return MessagePackSerializer.Deserialize<Forecast>(in _messageData, MessagePackSerializerOptions.DefaultAot);
     }
 
     [Benchmark(Description = "protobuf-net")]

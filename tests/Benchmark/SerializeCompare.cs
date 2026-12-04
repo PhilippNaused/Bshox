@@ -26,8 +26,6 @@ public class SerializeCompare
 
     internal void Setup(Random random)
     {
-        // doesn't work: MessagePack.FormatterNotRegisteredException : System.DateTime[] is not registered in resolver: Benchmark.Models.MyMessagePackResolver
-        // MessagePackSerializer.DefaultOptions = MessagePackSerializer.DefaultOptions.WithResolver(MyMessagePackResolver.Instance);
         data = new Forecast[Count];
         data2 = new Forecast2Array
         {
@@ -65,7 +63,7 @@ public class SerializeCompare
     public object MessagePack()
     {
         buffer.Reset();
-        MessagePackSerializer.Serialize(buffer, data);
+        MessagePackSerializer.Serialize(buffer, data, MessagePackSerializerOptions.DefaultAot);
         return buffer;
     }
 
