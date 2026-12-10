@@ -24,7 +24,7 @@
     <PackageVersion Include="protobuf-net" Version="3.4.51" />
     <PackageVersion Include="SharpFuzz" Version="2.3.0" />
     <PackageVersion Include="System.Memory" Version="4.6.3" />
-    <PackageVersion Include="System.Text.Json" Version="11.0.0" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="TUnit" Version="1.90.1" />
     <PackageVersion Include="TUnit.Core" Version="1.90.1" />
   </ItemGroup>
